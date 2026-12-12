@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MiniRedis.Cli/MiniRedis.Cli.csproj" />
+    <Project Path="src/MiniRedis.Protocol/MiniRedis.Protocol.csproj" />
+    <Project Path="src/MiniRedis.Server/MiniRedis.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MiniRedis.UnitTests/MiniRedis.UnitTests.csproj" />
+    <Project Path="tests/MiniRedis.IntegrationTests/MiniRedis.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/MiniRedis.Benchmarks/MiniRedis.Benchmarks.csproj" />
+  </Folder>
+</Solution>

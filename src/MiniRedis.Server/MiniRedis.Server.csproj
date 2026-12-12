@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MiniRedis.Protocol/MiniRedis.Protocol.csproj" />
+    <InternalsVisibleTo Include="MiniRedis.UnitTests" />
+    <InternalsVisibleTo Include="MiniRedis.IntegrationTests" />
+  </ItemGroup>
+</Project>
